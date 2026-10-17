@@ -1,0 +1,50 @@
+{
+  "name": "fluxmotion",
+  "version": "0.1.0",
+  "description": "A lightweight, framework-agnostic animation engine with React and Vue adapters.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/vue.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "animation",
+    "typescript",
+    "react",
+    "vue",
+    "spring",
+    "gestures"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "jsdom": "^24.1.3",
+    "react": "latest",
+    "react-dom": "latest",
+    "tsup": "^8.3.6",
+    "typescript": "^5.6.3",
+    "vitest": "latest",
+    "vue": "latest"
+  }
+}
